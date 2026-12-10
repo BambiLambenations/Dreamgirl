@@ -1,0 +1,373 @@
+/*
+ * PINK STARDUST — Kawaii Celestial Vencord Theme
+ * Bubblegum pink • Lavender • Midnight galaxy • Animated fairy dust
+ *
+ * Install:
+ * 1. Paste into Vencord QuickCSS, OR
+ * 2. Save as pink-stardust.theme.css and upload to your GitHub repository.
+ *
+ * This theme uses CSS-only colors, gradients, glows, and decorative text.
+ * No external image/font URLs are required.
+ */
+
+/* =========================
+   ୨୧ COLOR PALETTE ୨୧
+   ========================= */
+
+:root {
+    --background-primary: #170b25 !important;
+    --background-secondary: #21102f !important;
+    --background-secondary-alt: #321541 !important;
+    --background-tertiary: #10071c !important;
+    --background-floating: #32143e !important;
+    --background-accent: #d64ba9 !important;
+
+    --channeltextarea-background: #291334 !important;
+
+    --text-normal: #ffe1f5 !important;
+    --text-muted: #d19abd !important;
+    --header-primary: #fff0fb !important;
+    --header-secondary: #f4b8df !important;
+
+    --interactive-normal: #f3a8db !important;
+    --interactive-hover: #ffddf5 !important;
+    --interactive-active: #ffffff !important;
+
+    --brand-experiment: #ff62c5 !important;
+    --brand-experiment-560: #ed4eb7 !important;
+
+    --scrollbar-auto-thumb: #ed70c5 !important;
+    --scrollbar-auto-track: #180d25 !important;
+}
+
+/* =========================
+   ✧ GALAXY BACKGROUND ✧
+   ========================= */
+
+body,
+#app-mount {
+    background-color: #12091e !important;
+    background-image:
+        radial-gradient(ellipse at 15% 15%, #b32d8b55 0, transparent 40%),
+        radial-gradient(ellipse at 85% 20%, #8b36b855 0, transparent 38%),
+        radial-gradient(ellipse at 50% 90%, #e54ca344 0, transparent 45%),
+        radial-gradient(circle, #fff0ff 1px, transparent 1.8px),
+        radial-gradient(circle, #ff83da 1.2px, transparent 2px),
+        radial-gradient(circle, #d6a0ff 1px, transparent 2px) !important;
+    background-size:
+        auto,
+        auto,
+        auto,
+        65px 65px,
+        110px 110px,
+        155px 155px !important;
+    background-position:
+        center,
+        center,
+        center,
+        10px 15px,
+        35px 55px,
+        80px 20px !important;
+}
+
+/* =========================
+   ♡ SIDEBARS & PANELS ♡
+   ========================= */
+
+[class*="sidebar"],
+[class*="privateChannels"] {
+    background: rgba(27, 10, 39, 0.96) !important;
+    border-right: 1px solid #e65abf44 !important;
+}
+
+[class*="members"] {
+    background: rgba(25, 10, 38, 0.97) !important;
+}
+
+[class*="chatContent"] {
+    background-color: rgba(19, 9, 31, 0.88) !important;
+}
+
+[class*="title"] {
+    background: rgba(35, 13, 47, 0.97) !important;
+}
+
+[class*="toolbar"] {
+    color: #ffb7e7 !important;
+}
+
+/* =========================
+   ✦ CHANNEL HIGHLIGHTS ✦
+   ========================= */
+
+[class*="modeSelected"] {
+    background: linear-gradient(110deg, #a62d86, #e34bb6, #a94bce) !important;
+    border-radius: 14px !important;
+    box-shadow:
+        0 0 8px #ff70d8,
+        0 0 18px #e44bb688,
+        inset 0 0 10px #ffc4f744 !important;
+}
+
+[class*="modeSelected"] [class*="name"],
+[class*="modeSelected"] [class*="icon"] {
+    color: #ffffff !important;
+}
+
+[class*="modeUnread"] {
+    background: #54244f !important;
+    border-radius: 12px !important;
+}
+
+[class*="channel"]:hover {
+    background: #e34bb622 !important;
+    border-radius: 12px !important;
+    box-shadow: inset 0 0 12px #ff8cda22 !important;
+}
+
+/* =========================
+   ⋆ CHAT & MESSAGE BOX ⋆
+   ========================= */
+
+[class*="message"]:hover {
+    background: #e34bb614 !important;
+    border-radius: 12px !important;
+}
+
+[class*="channelTextArea"] {
+    background: #291333 !important;
+    border: 1px solid #ed69c5 !important;
+    border-radius: 20px !important;
+    box-shadow:
+        0 0 10px #ff5bc955,
+        0 0 22px #b83ca833 !important;
+}
+
+[class*="channelTextArea"]:focus-within {
+    border-color: #ffc0ed !important;
+    box-shadow:
+        0 0 12px #ff70d8,
+        0 0 28px #ff48bd88 !important;
+}
+
+/* =========================
+   ♡ MEMBERS & PROFILES ♡
+   ========================= */
+
+[class*="member"] {
+    border-radius: 12px !important;
+}
+
+[class*="member"]:hover {
+    background: #df55b333 !important;
+}
+
+[class*="userPopout"],
+[class*="userProfileModal"],
+[class*="profilePanel"] {
+    background: #281133 !important;
+    border: 1px solid #f16bc9 !important;
+    border-radius: 20px !important;
+    box-shadow:
+        0 0 12px #ff67d866,
+        0 0 28px #d13caa55 !important;
+}
+
+/* =========================
+   ✧ BUTTONS & SCROLLBARS ✧
+   ========================= */
+
+button {
+    transition: filter 0.25s ease, text-shadow 0.25s ease !important;
+}
+
+button:hover {
+    filter: brightness(1.25) !important;
+    text-shadow: 0 0 8px #ffb7e7 !important;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(#ffb2e5, #ff55c8, #a64dce) !important;
+    border-radius: 20px !important;
+}
+
+::-webkit-scrollbar-track {
+    background: #170b25 !important;
+}
+
+[class*="container"] {
+    scrollbar-color: #ed70c5 transparent;
+}
+
+::selection {
+    background: #ed59bd !important;
+    color: #ffffff !important;
+}
+
+/* =========================
+   ୨୧ CELESTIAL CORNER CHARMS ୨୧
+   ========================= */
+
+#app-mount::after {
+    content: "୨୧  ✧  ⋆｡˚ ☾ ˚｡⋆  ✧  ♡";
+    position: fixed;
+    top: 8px;
+    right: 22px;
+    color: #ffc4ed;
+    font-size: 18px;
+    letter-spacing: 4px;
+    text-shadow:
+        0 0 5px #ffffff,
+        0 0 10px #ff70d8,
+        0 0 22px #ff39c4,
+        0 0 35px #b83aff;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.9;
+}
+
+/* Bottom-right decorative stars */
+
+#app-mount::before {
+    content: "✧ ˚₊‧ ♡ ‧₊˚ ✦ ˚₊‧ ☾ ‧₊˚ ✧";
+    position: fixed;
+    bottom: 12px;
+    right: 25px;
+    color: #ffb5e8;
+    font-size: 15px;
+    letter-spacing: 5px;
+    text-shadow:
+        0 0 8px #ff6bd5,
+        0 0 18px #ff36c5,
+        0 0 28px #bd5cff;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.85;
+}
+
+/* =========================
+   ✨ ANIMATED FAIRY DUST ✨
+   ========================= */
+
+/* Twinkling star field */
+body::before {
+    content: "✧       ⋆        ✦       ˚       ✧       ⋆       ✦";
+    position: fixed;
+    inset: 5% 0 5%;
+    width: 100%;
+    height: 90%;
+    pointer-events: none;
+    z-index: 9998;
+    color: #ffc4ed;
+    font-size: 23px;
+    letter-spacing: 35px;
+    line-height: 130px;
+    word-spacing: 25px;
+    text-shadow:
+        0 0 5px #ffffff,
+        0 0 12px #ff70d8,
+        0 0 25px #ff35c5;
+    opacity: 0.55;
+    animation: pinkFairyTwinkle 3s ease-in-out infinite alternate;
+}
+
+/* Floating moons and hearts */
+body::after {
+    content: "☾       ✧        ♡       ☽       ✦       ☾";
+    position: fixed;
+    inset: 5% 0;
+    width: 100%;
+    height: 90%;
+    pointer-events: none;
+    z-index: 9997;
+    color: #ffb8e8;
+    font-size: 19px;
+    letter-spacing: 45px;
+    line-height: 170px;
+    word-spacing: 35px;
+    text-shadow:
+        0 0 8px #ff9cde,
+        0 0 18px #e34bb6,
+        0 0 28px #b76bff;
+    opacity: 0.45;
+    animation: pinkFairyFloat 8s ease-in-out infinite alternate;
+}
+
+@keyframes pinkFairyTwinkle {
+    0% {
+        opacity: 0.2;
+        filter: brightness(0.7);
+    }
+    50% {
+        opacity: 0.85;
+        filter: brightness(1.5);
+    }
+    100% {
+        opacity: 0.4;
+        filter: brightness(1);
+    }
+}
+
+@keyframes pinkFairyFloat {
+    0% {
+        transform: translateY(12px);
+        opacity: 0.25;
+    }
+    50% {
+        opacity: 0.65;
+    }
+    100% {
+        transform: translateY(-18px);
+        opacity: 0.4;
+    }
+}
+
+/* Soft breathing pink glow */
+[class*="modeSelected"],
+[class*="channelTextArea"],
+[class*="userPopout"] {
+    animation: pinkStardustGlow 4s ease-in-out infinite alternate;
+}
+
+@keyframes pinkStardustGlow {
+    from {
+        filter: drop-shadow(0 0 2px #ff65d0);
+    }
+    to {
+        filter: drop-shadow(0 0 7px #e85bff);
+    }
+}
+
+/* Sparkly toolbar hover */
+[class*="toolbar"] button:hover,
+[class*="actionButton"]:hover {
+    animation: pinkIconSparkle 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes pinkIconSparkle {
+    from {
+        filter: drop-shadow(0 0 2px #ffb8e8);
+    }
+    to {
+        filter: drop-shadow(0 0 10px #ff4ecb);
+    }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    body::before,
+    body::after,
+    [class*="modeSelected"],
+    [class*="channelTextArea"],
+    [class*="userPopout"],
+    [class*="toolbar"] button:hover,
+    [class*="actionButton"]:hover {
+        animation: none !important;
+    }
+}
+
+/*
+ * ♡ ୨୧ ♡
+ * made of sugar, stardust & moonlight
+ * ☾ ⋆｡˚ ✧
+ */
